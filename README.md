@@ -72,7 +72,7 @@ Arizona State University (ASU) is a large public research university based in Te
 
 Everything profiled for Arizona State University is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arizona-state-university/](https://apis.io/providers/arizona-state-university/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (41)
 
 - [ASU Shibboleth SAML 2.0 Identity Provider](https://apis.io/apis/arizona-state-university/shibboleth-idp/) — ASU's own Shibboleth Identity Provider, entityID urn:mace:incommon:asu.edu, asserting the scope asu.edu. ASU publishes the signed entity descriptor from its…
 - [InCommon Federation registration (urn:mace:incommon:asu.edu)](https://apis.io/apis/arizona-state-university/incommon-federation-registration/) — ASU's registration in the InCommon Federation, retrievable as signed SAML metadata from the InCommon MDQ service and flowing onward into eduGAIN. This is…
@@ -86,16 +86,88 @@ Everything profiled for Arizona State University is published on APIs.io rather 
 - [DataCite membership and repository registration](https://apis.io/apis/arizona-state-university/datacite-registration/) — ASU is a DataCite member (provider symbol ASU, memberType consortium_organization, created 2020-09-22) and mints DOIs through the institutional repository…
 - [Crossref membership (member 37851)](https://apis.io/apis/arizona-state-university/crossref-registration/) — ASU is a Crossref member, id 37851, primary-name "Arizona State University", located in Tempe, AZ, depositing under DOI prefix 10.58875 with 351 DOIs…
 - [ROR organization record (03efmqc40)](https://apis.io/apis/arizona-state-university/ror-registration/) — ASU's Research Organization Registry record, ror.org/03efmqc40, established 1885, status active, domain asu.edu, carrying 11 Crossref Funder IDs, GRID…
+- [Arizona State University Academic Plan API](https://apis.io/apis/arizona-state-university/arizona-state-university-academic-plan-api/) — Operations related to student academic plans
+- [Arizona State University Academic Status Report API](https://apis.io/apis/arizona-state-university/arizona-state-university-academic-status-report-api/) — Operations related to academic status reports
+- [Arizona State University Advising Note API](https://apis.io/apis/arizona-state-university/arizona-state-university-advising-note-api/) — Operations related to advising notes
+- [Arizona State University ASU Sync Class Override API](https://apis.io/apis/arizona-state-university/arizona-state-university-asu-sync-class-override-api/) — Operations related to ASU Sync class overrides
+- [Arizona State University Class API](https://apis.io/apis/arizona-state-university/arizona-state-university-class-api/) — Operations related to class instances and instructors
+- [Arizona State University Codeset API](https://apis.io/apis/arizona-state-university/arizona-state-university-codeset-api/) — Operations related to various codesets
+- [Arizona State University Course API](https://apis.io/apis/arizona-state-university/arizona-state-university-course-api/) — Operations related to course offerings
+- [Arizona State University Credit By Exam API](https://apis.io/apis/arizona-state-university/arizona-state-university-credit-by-exam-api/) — Operations related to credit by exam records
+- [Arizona State University Degree API](https://apis.io/apis/arizona-state-university/arizona-state-university-degree-api/) — Operations related to student degree records
+- [Arizona State University Enrollment API](https://apis.io/apis/arizona-state-university/arizona-state-university-enrollment-api/) — Operations related to student enrollments
+- [Arizona State University Guest Access API](https://apis.io/apis/arizona-state-university/arizona-state-university-guest-access-api/) — Operations related to parent/guest access records
+- [Arizona State University LMS User Announcement API](https://apis.io/apis/arizona-state-university/arizona-state-university-lms-user-announcement-api/) — Operations related to LMS user announcements
+- [Arizona State University LMS User Assignment API](https://apis.io/apis/arizona-state-university/arizona-state-university-lms-user-assignment-api/) — Operations related to LMS user assignments
+- [Arizona State University Mailing Address API](https://apis.io/apis/arizona-state-university/arizona-state-university-mailing-address-api/) — Operations related to mailing address records
+- [Arizona State University Me API](https://apis.io/apis/arizona-state-university/arizona-state-university-me-api/) — Operations related to the current authenticated user
+- [Arizona State University Person API](https://apis.io/apis/arizona-state-university/arizona-state-university-person-api/) — Operations related to person records
+- [Arizona State University Phone API](https://apis.io/apis/arizona-state-university/arizona-state-university-phone-api/) — Operations related to phone records
+- [Arizona State University Posted Transfer Work API](https://apis.io/apis/arizona-state-university/arizona-state-university-posted-transfer-work-api/) — Endpoints for retrieving posted transfer work for students.
+- [Arizona State University Principal API](https://apis.io/apis/arizona-state-university/arizona-state-university-principal-api/) — Operations related to user principals and identities
+- [Arizona State University PS User Role Membership API](https://apis.io/apis/arizona-state-university/arizona-state-university-ps-user-role-membership-api/) — Operations related to PeopleSoft user role memberships
+- [Arizona State University Received Transfer Work API](https://apis.io/apis/arizona-state-university/arizona-state-university-received-transfer-work-api/) — Operations related to received transfer work records
+- [Arizona State University SCAP Partner API](https://apis.io/apis/arizona-state-university/arizona-state-university-scap-partner-api/) — Operations related to SCAP partner data
+- [Arizona State University Service Indicator API](https://apis.io/apis/arizona-state-university/arizona-state-university-service-indicator-api/) — Operations related to service indicator records
+- [Arizona State University Service Subscription API](https://apis.io/apis/arizona-state-university/arizona-state-university-service-subscription-api/) — Operations related to service subscriptions
+- [Arizona State University Student Career Term API](https://apis.io/apis/arizona-state-university/arizona-state-university-student-career-term-api/) — Operations related to student career terms
+- [Arizona State University Student Group Membership API](https://apis.io/apis/arizona-state-university/arizona-state-university-student-group-membership-api/) — Operations related to student group memberships
+- [Arizona State University Suncard Photo API](https://apis.io/apis/arizona-state-university/arizona-state-university-suncard-photo-api/) — Endpoints for retrieving Suncard photos for students.
+- [Arizona State University Visa Permit API](https://apis.io/apis/arizona-state-university/arizona-state-university-visa-permit-api/) — Operations related to visa and permit records
+- [Arizona State University Zoom User API](https://apis.io/apis/arizona-state-university/arizona-state-university-zoom-user-api/) — Operations related to Zoom user information
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Arizona State University Agentic Access](https://apis.io/agentic-access/arizona-state-university/arizona-state-university-agentic-access/)
+
+#### JSON Schema (47)
+
+The data models the API reads and writes.
+
+- [AcadPlan](https://apis.io/schemas/arizona-state-university/arizona-state-university-acad-plan/)
+- [AcademicStatusReport](https://apis.io/schemas/arizona-state-university/arizona-state-university-academic-status-report/)
+- [AdmissionsApplicationFee](https://apis.io/schemas/arizona-state-university/arizona-state-university-admissions-application-fee/)
+- [AdvisingNote](https://apis.io/schemas/arizona-state-university/arizona-state-university-advising-note/)
+- [AsuSyncClassOverride](https://apis.io/schemas/arizona-state-university/arizona-state-university-asu-sync-class-override/)
+- [AsuSyncClassOverridesByClassNumber](https://apis.io/schemas/arizona-state-university/arizona-state-university-asu-sync-class-overrides-by-class-number/)
+- [AsuriteIdList](https://apis.io/schemas/arizona-state-university/arizona-state-university-asurite-id-list/)
+- [ClassInstructorsByStrm](https://apis.io/schemas/arizona-state-university/arizona-state-university-class-instructors-by-strm/)
+- [ClassListingEntry](https://apis.io/schemas/arizona-state-university/arizona-state-university-class-listing-entry/)
+- [ClassResponseFull](https://apis.io/schemas/arizona-state-university/arizona-state-university-class-response-full/)
+- [CodesetAcadPlan](https://apis.io/schemas/arizona-state-university/arizona-state-university-codeset-acad-plan/)
+- [CodesetCollege](https://apis.io/schemas/arizona-state-university/arizona-state-university-codeset-college/)
+- [CourseOfferingTerm](https://apis.io/schemas/arizona-state-university/arizona-state-university-course-offering-term/)
+- [CreditByExam](https://apis.io/schemas/arizona-state-university/arizona-state-university-credit-by-exam/)
+- [DegreeResponse](https://apis.io/schemas/arizona-state-university/arizona-state-university-degree-response/)
+- [EmplidList](https://apis.io/schemas/arizona-state-university/arizona-state-university-emplid-list/)
+- [EnrollmentByStrm](https://apis.io/schemas/arizona-state-university/arizona-state-university-enrollment-by-strm/)
+- [EnrollmentResponseByClass](https://apis.io/schemas/arizona-state-university/arizona-state-university-enrollment-response-by-class/)
+- [EnrollmentRoster](https://apis.io/schemas/arizona-state-university/arizona-state-university-enrollment-roster/)
+- [ExternalOrganization](https://apis.io/schemas/arizona-state-university/arizona-state-university-external-organization/)
+- [GuestAccess](https://apis.io/schemas/arizona-state-university/arizona-state-university-guest-access/)
+- [LmsAnnouncementsByCourseId](https://apis.io/schemas/arizona-state-university/arizona-state-university-lms-announcements-by-course-id/)
+- [LmsAssignmentsByCourseId](https://apis.io/schemas/arizona-state-university/arizona-state-university-lms-assignments-by-course-id/)
+- [LmsUserAnnouncement](https://apis.io/schemas/arizona-state-university/arizona-state-university-lms-user-announcement/)
+- [LmsUserAssignment](https://apis.io/schemas/arizona-state-university/arizona-state-university-lms-user-assignment/)
+- …and 22 more published on APIs.io
 
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Arizona State University Context](https://apis.io/jsonld/arizona-state-university/arizona-state-university-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Arizona State University API Rules](https://apis.io/rules/arizona-state-university/arizona-state-university-rules/)
 
 #### Security (3)
 
@@ -128,23 +200,26 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.asu.edu/)
+- [Documentation](https://docs.asu.edu/)
 - [Support](https://links.asu.edu/)
 - [Blog](https://news.asu.edu/)
+- [Security](https://www.asu.edu/about/privacy/security)
+- [Terms of service](https://www.asu.edu/about/terms-of-use)
 - [Privacy policy](https://www.asu.edu/privacy/)
 - [GitHub](https://github.com/ASU)
 
 ## API Evangelist rating
 
-**Kin Score 22.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 25.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 17.3 |
+| Contract quality | 20.3 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
 **Agent readiness 3.1** — human-only
 
@@ -169,6 +244,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.5** — Education & Research
 
